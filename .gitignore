@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Xcode build
+.build/
+build/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+
+# User config & logs (nigdy nie commituj — zawiera klucze API)
+*.log
+.nemo/
+.jarvis/
+api_key
+config.json
+
+# Tymczasowe / archiwa
+*.dmg
+*.zip
+*.bak*
